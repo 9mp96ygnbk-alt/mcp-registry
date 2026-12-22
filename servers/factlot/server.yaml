@@ -1,0 +1,21 @@
+name: factlot
+image: mcp/factlot
+type: server
+meta:
+  category: finance
+  tags:
+    - finance
+    - real-estate
+    - calculators
+about:
+  title: FactLot
+  description: Deterministic commercial real estate calculators for AI agents (rent schedules, net effective rent, CAM reconciliation, debt sizing, loan amortization, DCF, direct capitalization, equity waterfalls, ASC 842 remeasurement, Texas unequal appraisal, prepayment and defeasance, NPV/IRR, hotel metrics) returning every step, warnings and a versioned formula ID, plus canonical parcel/entity/space IDs and fact validation. Runs offline; no API key.
+  icon: https://avatars.githubusercontent.com/u/334013168?s=400&v=4
+source:
+  project: https://github.com/factlot/factlot
+  commit: 335d13bfb901cd0420586f1b9105e9cd0eb74910
+run:
+  command:
+    - node
+    - packages/mcp/dist/bin.js
+  disableNetwork: true
